@@ -8,6 +8,8 @@ updated: 2026-07-21
 
 # Cole Medin - AI Knowledge Base
 
+[![OKF BundleDex](https://bundledex.net/static-badge.svg)](https://bundledex.net)
+
 A synthesized, densely cross-linked knowledge base mined from [Cole Medin's](https://www.youtube.com/@ColeMedin) **entire long-form YouTube catalog** - agentic coding, AI engineering, RAG, harnesses, memory systems, and more. It is an [Open Knowledge Format](https://github.com/GoogleCloudPlatform/knowledge-catalog) (OKF v0.1) bundle and a Karpathy-style [LLM wiki](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f): plain markdown + YAML frontmatter, navigated by index and relative links, no database and no embeddings required.
 
 **The point:** drop this folder next to your project and any coding agent can answer questions from Cole's videos with citations back to the exact video and timestamp - zero integration, no RAG stack, no API keys.
